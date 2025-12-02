@@ -1,0 +1,9 @@
+# Full set of configurations
+- ros_topic_name: "/lidar"
+  gz_topic_name: "/lidar"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  subscriber_queue: 5
+  publisher_queue: 6
+  lazy: true
+  direction: BIDIRECTIONAL
