@@ -1,0 +1,39 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Max Value: 1
+      Median window: 5
+      Min Value: 0
+      Name: NameOverlay
+      Normalize Range: true
+      Queue Size: 2
+      Transport Hint: raw
+      Image Topic: /name_overlay/image
+  Global Options:
+    Background Color: 0; 0; 0
+    Fixed Frame: map
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.0
+      Pitch: 0.5
+      Yaw: 0.5
+      Target Frame: base_link
+      Name: Orbit
+Window Geometry:
+  Width: 1280
+  Height: 720
+  X: 50
+  Y: 50
