@@ -1,0 +1,7 @@
+float64 num1
+float64 num2
+string operator
+---
+float64 result
+---
+int32 count
