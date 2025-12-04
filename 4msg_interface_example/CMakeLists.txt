@@ -23,6 +23,7 @@ set(msg_files
 set(srv_files
   "srv/PlusService.srv"
   "srv/TwoStringService.srv"  # 추가
+  "srv/OverlayText.srv"
       
 )
 
